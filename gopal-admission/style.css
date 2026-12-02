@@ -1,0 +1,237 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f1f3ff;
+  color: #25254a;
+  padding: 30px 15px;
+}
+
+/* Heading */
+h1 {
+  max-width: 1100px;
+  margin: 0 auto 24px;
+  padding: 22px 16px;
+  text-align: center;
+  color: #fff;
+  font-size: 27px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  box-shadow: 0 8px 24px rgba(79, 70, 229, 0.18);
+}
+
+/* Form Layout */
+form {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+/* Fieldset */
+fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid #e4e7f5;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 5px 18px rgba(30, 41, 90, 0.06);
+}
+
+/* Legend */
+legend {
+  display: block;
+  width: 100%;
+  padding: 11px 16px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #2563eb, #6366f1);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* Paragraph */
+fieldset p {
+  display: grid;
+  grid-template-columns: 155px minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  margin: 14px 0 0;
+}
+
+/* Label */
+label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Input, Textarea, Select */
+input,
+textarea,
+select {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  padding: 11px 12px;
+  border: 1px solid #cfd4e6;
+  border-radius: 8px;
+  outline: none;
+  background: #fafaff;
+  color: #25254a;
+  font-family: inherit;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+/* Focus Effect */
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: #6366f1;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.13);
+}
+
+/* Placeholder */
+input::placeholder,
+textarea::placeholder {
+  color: #999bb0;
+}
+
+/* Textarea */
+textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+/* Multiple Select */
+select[multiple] {
+  min-height: 150px;
+}
+
+optgroup {
+  color: #4f46e5;
+  font-weight: 700;
+}
+
+option {
+  padding: 5px;
+}
+
+/* Progress and Meter */
+progress,
+meter {
+  width: 100%;
+  height: 16px;
+}
+
+progress {
+  accent-color: #4f46e5;
+}
+
+/* Hide BR */
+form > br {
+  display: none;
+}
+
+/* Buttons */
+form > button {
+  display: inline-block;
+  margin: 0;
+  padding: 12px 28px;
+  border: 0;
+  border-radius: 9px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* Submit Button */
+form > button[type="submit"] {
+  justify-self: end;
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+  color: #fff;
+}
+
+/* Reset Button */
+form > button[type="reset"] {
+  justify-self: start;
+  background: #e5e7eb;
+  color: #333;
+}
+
+/* Button Hover */
+form > button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.13);
+}
+
+form > button[type="reset"]:hover {
+  background: #d1d5db;
+}
+
+/* Tablet and Mobile Responsive */
+@media (max-width: 768px) {
+  body {
+    padding: 20px 12px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  form {
+    grid-template-columns: 1fr;
+  }
+
+  fieldset {
+    padding: 18px;
+  }
+
+  form > button[type="submit"],
+  form > button[type="reset"] {
+    justify-self: center;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  body {
+    padding: 15px 10px;
+  }
+
+  h1 {
+    padding: 17px 12px;
+    font-size: 18px;
+  }
+
+  fieldset {
+    padding: 14px;
+  }
+
+  legend {
+    padding: 10px 12px;
+    font-size: 14px;
+  }
+
+  fieldset p {
+    grid-template-columns: 1fr;
+    gap: 7px;
+  }
+
+  form > button {
+    padding: 11px 22px;
+  }
+}
